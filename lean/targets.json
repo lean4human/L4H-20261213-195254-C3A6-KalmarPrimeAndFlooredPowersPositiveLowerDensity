@@ -15,14 +15,14 @@
       "state": "preparing",
       "target_digest": "05c4f6cbacd45641417f233be2d8796d00ed362e24fb09fc09830abb27608051",
       "source": {
-        "revision": "500845b521a55dfcac36acd0a635e1a336b56329",
+        "revision": "e4565605a8baf2f1f966780ee2a0b90f8cbab665",
         "path": "README.md",
-        "sha256": "e50442911d9433e57c14a8b20bca3e8e3d33ad6e1bf88b0d4e7b0ba880e6d232",
+        "sha256": "effc66a7f6aae96d625905df5328d03ff83b179cd103c966156ddefb86af59bf",
         "authors": [
           "László Kalmár"
         ],
         "locator": "Some unsolved problems, volume 6, 1961, printed page 230, item 14, first paragraph. The sentence beginning with L. Kalmár asked me.",
-        "prior_credit": "Paul Erdős recorded László Kalmár’s question and predicted an affirmative answer. Romanoff proved the integer-base case in 1934. Yuchen Ding’s 2026 revision proves the almost-everywhere statement and treats specific algebraic bases, including the golden ratio and Pisot and Salem numbers, using Ballot and Luca’s recurrence theorem for the general algebraic case."
+        "prior_credit": "Paul Erdős recorded László Kalmár’s question in 1961 and expected an affirmative answer. N. P. Romanoff proved positive lower asymptotic density for every integer base greater than one in 1934. In version 6 of his preprint, Yuchen Ding proves positive lower asymptotic density for Lebesgue-almost every real base greater than one. For the golden ratio, he uses Ballot and Luca’s recurrence theorem to obtain positivity and a covering congruence argument to give an explicit upper bound on the upper density. Ding also proves that the set and its complement both have positive lower asymptotic density for real algebraic integer bases greater than one whose other conjugates all have absolute value at most one, including Pisot and Salem numbers. His proof of positivity for this class applies Ballot and Luca’s theorem to the sequence of traces."
       },
       "reading": {
         "en": {
