@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For a real number $C>1$, let",
+      "id": "real-base",
+      "lean_fragment": "∀ C : ℝ, 1 < C →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "S_C=\\{p+\\lfloor C^k\\rfloor : p\\text{ is prime},\\ k\\in\\mathbb{Z}_{\\ge 0}\\}.",
+      "id": "prime-and-floor-power",
+      "lean_fragment": "∃ p k : ℕ, Nat.Prime p ∧ n = p + Nat.floor (C ^ k)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "|S_C\\cap\\{1,\\ldots,N\\}|",
+      "id": "initial-interval",
+      "lean_fragment": "Set.ncard {n : ℕ | 1 ≤ n ∧ n ≤ N ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\liminf_{N\\to\\infty}\\frac{|S_C\\cap\\{1,\\ldots,N\\}|}{N}>0",
+      "id": "positive-lower-density",
+      "lean_fragment": "∃ δ : ℝ, 0 < δ ∧\n    ∃ N₀ : ℕ, ∀ N : ℕ, N₀ ≤ N →\n      δ * (N : ℝ) ≤",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-e4565605a8baf2f1f966780ee2a0b90f8cbab665",
+  "reading": {
+    "en": {
+      "contribution": "The formalization uses a positive bound that may depend on the base and must hold in every sufficiently large initial interval. A proof answers Kalmár’s question affirmatively for every eligible real base. A disproof establishes that some eligible real base has lower asymptotic density zero.",
+      "credit": "László Kalmár posed the question and Paul Erdős recorded it in 1961. N. P. Romanoff proved the result for integer bases. Yuchen Ding proved the result for Lebesgue-almost every real base greater than one in version six of his preprint. For the golden ratio and for the stated class of algebraic integer bases, Ding uses the recurrence theorem of Ballot and Luca to obtain positive lower density and establishes upper density bounds below one.",
+      "motivation": "Romanoff’s theorem gives a positive proportion of prime-plus-power sums for integer bases greater than one. Kalmár asked whether the same lower density property holds for every real base greater than one after rounding each power down.",
+      "statement": "For a real number $C>1$, let\n$$\nS_C=\\{p+\\lfloor C^k\\rfloor : p\\text{ is prime},\\ k\\in\\mathbb{Z}_{\\ge 0}\\}.\n$$\nDoes $S_C$ have positive lower asymptotic density for every such $C$? In other words, does\n$$\n\\liminf_{N\\to\\infty}\\frac{|S_C\\cap\\{1,\\ldots,N\\}|}{N}>0\n$$\nhold for every $C>1$?",
+      "title": "Kalmár’s Romanoff-type problem on primes and floored powers"
+    },
+    "zh": {
+      "contribution": "形式化要求每个底数各自有一个正下界，且这个下界在每个充分大的初始区间都成立。证明将肯定地回答卡尔马尔的全称提问。否证则确立存在一个合格底数，使相应集合的下渐近密度为零。",
+      "credit": "拉斯洛·卡尔马尔提出问题，保罗·埃尔德什于一九六一年将它刊载。罗曼诺夫证明了整数底数的情形。Yuchen Ding 在预印本第六版证明了勒贝格意义下几乎处处的实数底数情形。他借助巴洛和卢卡的递推数列定理证明黄金比例和文中所列代数整数底数情形的正下密度，并给出小于一的上密度界。",
+      "motivation": "罗曼诺夫定理说明，底数为大于一的整数时，素数与该底数的幂之和占正比例。卡尔马尔问，把每个幂向下取整以后，这种正的下渐近密度能否推广到每个大于一的实数底数。",
+      "statement": "对实数 $C>1$，令\n$$\nS_C=\\{p+\\lfloor C^k\\rfloor : p\\text{ 为素数},\\ k\\in\\mathbb{Z}_{\\ge 0}\\}.\n$$\n每个这样的 $C$ 所对应的集合 $S_C$ 都有正的下渐近密度吗？也就是说，对每个 $C>1$，是否都有\n$$\n\\liminf_{N\\to\\infty}\\frac{|S_C\\cap\\{1,\\ldots,N\\}|}{N}>0?\n$$",
+      "title": "卡尔马尔关于素数与取整幂之和的罗曼诺夫型问题"
+    }
+  },
+  "repository": "lean4human/L4H-20261213-195254-C3A6-KalmarPrimeAndFlooredPowersPositiveLowerDensity",
+  "review_scope": {
+    "boundary_cases": "底数一被严格条件排除。零次幂等于一，允许它只额外加入零密度的素数加一集合，保持下极限。截点零的冻结式为零不等式，密度比只需考虑正截点。区间包含其右端点，左端点一符合正整数计数。",
+    "correspondence": {
+      "conclusion": "目标询问每个合格底数是否都有正的下渐近密度。证明给出每个底数的最终正下界。否证确立某个合格底数的非负计数比例下极限等于零。",
+      "correspondence": "对任意固定底数，若比例的下极限为正，取严格介于零与该下极限之间的数，则比例最终至少为该数。反过来，任何最终成立的正下界都给出正的下极限。在正整数截点处乘以截点等价于冻结计数式。",
+      "definitions": "集合成员是自然数素数与实底数的非负整数次幂向下取整后的和。计数使用从一到截点的闭区间，每个可表示的整数只计一次。",
+      "hypotheses": "底数实数且严格大于一。每个底数可有自己的正实数下界和自然数起点。作为表示见证的素数和指数可随被计数的整数而变。",
+      "reviewer": "site-review-JTeewjA3iQgz1Dr_lQ-_96N51uc1d0495rsSgxfibk0",
+      "scope": "完整范围是 Kalmár 的第 244 题。Erdős 第 14 项后续段落中的表示次数和最大整数提问各自独立。整数底数、几乎处处、黄金比例、受限代数整数及其上密度或补集结论均记录各自的适用范围。",
+      "source_statement": "Erdős《Some unsolved problems》印刷页 230 第 14 项首段记录了 Kalmár 的全称真假问句。Bloom 第 244 题的固定快照给出向下取整和非负整数指数。Romanoff 第 668 页脚注 1 用充分大截点上的正下界定义正密度。Ding v6 第 1 节用正的下渐近密度重述原问。"
+    },
+    "dependencies": "冻结声明导入 Mathlib，并直接使用自然数幂指数、Nat.floor、Nat.Prime 和 Set.ncard。固定上游 Erdos244.erdos_244 的 Set.lowerDensity 在自然数上用小于截点的初始区间。取上游截点为 Lean 截点加一后仅余比例分母的平移，极限相同。",
+    "domains": "底数和密度下界在实数域。截点、所计数的整数、素数和指数在自然数域。密度比的分子先用有限自然数集合计数，再与实数截点相比较。",
+    "nonvacuity": "例如底数二和二分之三都满足严格条件。对任一合格底数都能取素数二和指数零表示三，单个表示无法给出比例的正下界。自然数截点无界，任何选定起点后仍须满足所有后续不等式。",
+    "preparer": "site-publication-e4565605a8baf2f1f966780ee2a0b90f8cbab665",
+    "reviewer": "site-review-JTeewjA3iQgz1Dr_lQ-_96N51uc1d0495rsSgxfibk0",
+    "source_sha256": "effc66a7f6aae96d625905df5328d03ff83b179cd103c966156ddefb86af59bf",
+    "target_digest": "05c4f6cbacd45641417f233be2d8796d00ed362e24fb09fc09830abb27608051"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "László Kalmár"
+    ],
+    "locator": "Some unsolved problems, volume 6, 1961, printed page 230, item 14, first paragraph. The sentence beginning with L. Kalmár asked me.",
+    "path": "README.md",
+    "prior_credit": "Paul Erdős recorded László Kalmár’s question in 1961 and expected an affirmative answer. N. P. Romanoff proved positive lower asymptotic density for every integer base greater than one in 1934. In version 6 of his preprint, Yuchen Ding proves positive lower asymptotic density for Lebesgue-almost every real base greater than one. For the golden ratio, he uses Ballot and Luca’s recurrence theorem to obtain positivity and a covering congruence argument to give an explicit upper bound on the upper density. Ding also proves that the set and its complement both have positive lower asymptotic density for real algebraic integer bases greater than one whose other conjugates all have absolute value at most one, including Pisot and Salem numbers. His proof of positivity for this class applies Ballot and Luca’s theorem to the sequence of traces.",
+    "revision": "e4565605a8baf2f1f966780ee2a0b90f8cbab665",
+    "sha256": "effc66a7f6aae96d625905df5328d03ff83b179cd103c966156ddefb86af59bf"
+  },
+  "source_digest": "effc66a7f6aae96d625905df5328d03ff83b179cd103c966156ddefb86af59bf",
+  "sources": {
+    "README.md": {
+      "sha256": "effc66a7f6aae96d625905df5328d03ff83b179cd103c966156ddefb86af59bf"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\n∀ C : ℝ, 1 < C →\n  ∃ δ : ℝ, 0 < δ ∧\n    ∃ N₀ : ℕ, ∀ N : ℕ, N₀ ≤ N →\n      δ * (N : ℝ) ≤\n        (Set.ncard {n : ℕ | 1 ≤ n ∧ n ≤ N ∧\n          ∃ p k : ℕ, Nat.Prime p ∧ n = p + Nat.floor (C ^ k)} : ℝ)\n)\n",
+    "state": "preparing",
+    "target_digest": "05c4f6cbacd45641417f233be2d8796d00ed362e24fb09fc09830abb27608051"
+  },
+  "target_id": "proposition"
+}

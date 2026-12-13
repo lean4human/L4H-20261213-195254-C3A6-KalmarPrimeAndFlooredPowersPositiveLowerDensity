@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "底数恰好为一以及小于一的实数均不触发目标。任意接近一且严格大于一的实数仍在量词范围内。",
+      "clause": "real-base",
+      "conclusion": "正下密度是逐底数断言。经典否定移出全称量词，得到至少一个大于一的实数底数使正下密度失败。",
+      "definitions": "原刊的 A 和索引及冻结稿的 C 指同一个实数底数。变量改名不改变幂及取整运算。",
+      "dependencies": "原刊第 14 项首段、E244 固定快照及 Erdos244.erdos_244 都支持同一外层范围。Lean 以 Mathlib 的实数表示该底数。",
+      "hypotheses": "Lean 的实数域和严格不等式逐项对应原问的 A 大于一。原刊上一句专为 Romanoff 的结果限定整数底数。",
+      "nonvacuity": "底数二和二分之三都是合格输入。目标的后件需对每个合格输入成立，其中包括非整数底数。",
+      "quantifiers": "底数是外层全称量词。每次固定一个合格实数底数后，才存在为该底数选择的下界和截点。",
+      "scope_and_credit": "Kalmár 为提问者，Erdős 为刊载者且表明预期为真。原文称这项提问发生于数年前，所以一九六一年登记为刊载年。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "指数零合法且幂为一。省略该指数的版本最多减少素数加一集合中的成员，其计数比例趋于零，因而不改变下极限。",
+      "clause": "prime-and-floor-power",
+      "conclusion": "等式 n = p + Nat.floor (C ^ k) 连同素性条件，给出冻结题面集合成员关系的充分且必要条件。",
+      "definitions": "Nat.Prime 作用于自然数，C 的自然数次幂在实数域求值。Nat.floor 对此处的正实数给出通常向下取整所得的非负整数。",
+      "dependencies": "E244 固定页面直接列出非负指数。Ding v6 第 1 节用素数集合的零密度解释了从正整数指数改到非负整数指数的等价。",
+      "hypotheses": "底数大于一保证每个非负整数次幂至少为一，故自然数版本的向下取整与原稿的整数部分相符。",
+      "nonvacuity": "素数二和指数零给出整数三，所以每个合格底数都有集合成员。各次幂可能有相同的取整值，集合仍按成员计数。",
+      "quantifiers": "每个候选整数只需存在一个素数和一个非负整数指数。不同的候选整数可以使用不同见证。",
+      "scope_and_credit": "冻结成员定义来自 Kalmár 原问的和式。Ding 将黄金比例的奇数次幂取整与 Lucas 数列对应，属于该固定底数的部分成果。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "从一开始与原题的正整数范围相符。上游使用半开初始区间，令其截点为 N 加一可取得同一分子，而两个分母之比趋于一。",
+      "clause": "initial-interval",
+      "conclusion": "冻结式右端等于题面比例的分子。自然数截点为正时，将基数除以截点即得同一段初始区间内的表示比例。",
+      "definitions": "Set.ncard 取集合的自然数基数。该集合等于 S_C 与从一到 N 的整数闭区间的交集，因此每个元素只算一次。",
+      "dependencies": "Mathlib 的 Set.ncard 在有限集合上等于有限集合基数。冻结 Lean 显式给定区间，也与固定上游 Set.partialDensity 的初始区间定义一致。",
+      "hypotheses": "两个端点条件确保被计数集合是有限自然数区间的子集，所以所得基数为通常有限计数，可嵌入实数。",
+      "nonvacuity": "截点至少为三时集合包含三。有限区间的基数至多为截点，因此计数比例对正截点位于零和一之间。",
+      "quantifiers": "给定截点 N 后，集合推导式只遍历满足一至 N 的自然数，并逐个检查素数与取整幂表示是否存在。",
+      "scope_and_credit": "计数对象是可表示的整数。Erdős 在同页后续段落另问一般序列与素数的表示次数无界性，且另有关于最大整数 105 的猜测。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "截点零时左右两侧均为零且无除法。下极限为零是恰当的否定边界，因为所有正截点的计数比例均非负。",
+      "clause": "positive-lower-density",
+      "conclusion": "若下极限为正，取其一半即得最终下界。反向从原式除以正截点，可得下极限至少为所选正数。否证等价于某个合格底数对每个正下界、每个起点均有一个更晚或同点的截点使计数不等式失败，故下极限为零。",
+      "definitions": "下密度是正整数截点处的表示比例的下极限。该比例序列有界，因此正下极限等价于存在一个最终始终成立的正下界。",
+      "dependencies": "Romanoff 第 668 页脚注 1 和 Ding v6 第 1 节确定下密度语义。两方向的数学等价只需比例有界、下极限的定义和正截点乘除。",
+      "hypotheses": "乘除截点的等价计算在正截点进行。起点可提高到一。原刊所引定义的严格大于与冻结式的非严格界可通过减半同一个正下界对应。",
+      "nonvacuity": "任一自然数起点之后都有无限多截点。只证明无限多个截点的比例大于某个正数，无法给出目标要求的最终逐点界。",
+      "quantifiers": "每个合格底数下先选一个正实数下界，再选一个自然数起点，随后要求每个不小于该起点的截点都满足不等式。",
+      "scope_and_credit": "Romanoff 的定理 II 覆盖整数底数。Ding v6 定理 1.1 覆盖勒贝格几乎处处，定理 1.2 涵盖黄金比例，定理 1.3 涵盖其他共轭的绝对值至多一的实代数整数。后两处使用 Ballot 和 Luca 的递推数列定理证明正性，并给出各自的上密度约束。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1f877582a0cab0010d16146a4f774601d8ea3a1d6ecd2a48e812c34a1560de7f",
+  "repository": "lean4human/L4H-20261213-195254-C3A6-KalmarPrimeAndFlooredPowersPositiveLowerDensity",
+  "reviewer_operation": "site-review-JTeewjA3iQgz1Dr_lQ-_96N51uc1d0495rsSgxfibk0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "原刊第 230 页第 14 项首段明确问每个大于一的底数。该段以 Romanoff 整数底数定理引出此问，其 1934 年论文第 668 页脚注将正密度定义为计数比例从某个起点起持续大于一个正数。严格与非严格下界通过缩小正下界等价。E244 固定页面给出非负整数指数，Ding v6 第 1 节阐明零次幂的影响并用正的下极限重述原问。冻结稿和 Lean 分别实现同一个真假条件。肯定方向对应每个底数有最终正下界，否定方向对应某个底数的下极限为零。第 14 项后续段落的最大整数 105 和一般序列的表示次数是另立问题。Ding v6 的黄金比例上下界、代数整数范围和几乎处处结果也各有独立适用条件。",
+  "source_digest": "effc66a7f6aae96d625905df5328d03ff83b179cd103c966156ddefb86af59bf",
+  "target_id": "proposition"
+}
