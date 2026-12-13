@@ -27,3 +27,36 @@ The portal freezes the statement below and registers the exact [Lean target](../
 ## Definitions and assumptions
 
     The base $C$ is a real number with $C>1$, the exponent $k$ is a nonnegative integer, and $p$ is prime. The notation $\lfloor x\rfloor$ denotes the greatest integer at most $x$.
+
+## Source attribution
+
+Authors: László Kalmár
+
+Location: Some unsolved problems, volume 6, 1961, printed page 230, item 14, first paragraph. The sentence beginning with L. Kalmár asked me.
+
+Paul Erdős recorded László Kalmár’s question and predicted an affirmative answer. Romanoff proved the integer-base case in 1934. Yuchen Ding’s 2026 revision proves the almost-everywhere statement and treats specific algebraic bases, including the golden ratio and Pisot and Salem numbers, using Ballot and Luca’s recurrence theorem for the general algebraic case.
+
+Previous manuscript commit: `91fb697fd78d6a8095f43a3aec19737aa5d890a8`
+
+## 中文题名
+
+卡尔马尔关于素数与取整幂之和的罗曼诺夫型问题
+
+## 中文题面
+
+对实数 $C>1$，令
+$$
+S_C=\{p+\lfloor C^k\rfloor : p\text{ 为素数},\ k\in\mathbb{Z}_{\ge 0}\}.
+$$
+每个这样的 $C$ 所对应的集合 $S_C$ 都有正的下渐近密度吗？也就是说，对每个 $C>1$，是否都有
+$$
+\liminf_{N\to\infty}\frac{|S_C\cap\{1,\ldots,N\}|}{N}>0?
+$$
+
+## 中文假设
+
+底数 $C$ 是大于 $1$ 的实数，指数 $k$ 为非负整数，$p$ 为素数。记号 $\lfloor x\rfloor$ 表示不超过 $x$ 的最大整数。
+
+## 中文来源说明
+
+拉斯洛·卡尔马尔提出，保罗·埃尔德什记于 1961 年《一些未解决的问题》第 230 页第 14 项首段。托马斯·布卢姆的《埃尔德什问题》收录为第 244 题。
