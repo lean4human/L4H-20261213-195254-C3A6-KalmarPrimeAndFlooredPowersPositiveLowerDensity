@@ -15,9 +15,9 @@
       "state": "preparing",
       "target_digest": "05c4f6cbacd45641417f233be2d8796d00ed362e24fb09fc09830abb27608051",
       "source": {
-        "revision": "91fb697fd78d6a8095f43a3aec19737aa5d890a8",
+        "revision": "500845b521a55dfcac36acd0a635e1a336b56329",
         "path": "README.md",
-        "sha256": "e6901d16542dec95c86a8ef01dd2ce1096c7701e88298e88286b0dba6b898b0c",
+        "sha256": "e50442911d9433e57c14a8b20bca3e8e3d33ad6e1bf88b0d4e7b0ba880e6d232",
         "authors": [
           "László Kalmár"
         ],
