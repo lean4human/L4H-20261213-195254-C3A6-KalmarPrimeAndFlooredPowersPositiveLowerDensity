@@ -26,9 +26,9 @@ Authors: László Kalmár
 
 Location: Some unsolved problems, volume 6, 1961, printed page 230, item 14, first paragraph. The sentence beginning with L. Kalmár asked me.
 
-Paul Erdős recorded László Kalmár’s question and predicted an affirmative answer. Romanoff proved the integer-base case in 1934. Yuchen Ding’s 2026 revision proves the almost-everywhere statement and treats specific algebraic bases, including the golden ratio and Pisot and Salem numbers, using Ballot and Luca’s recurrence theorem for the general algebraic case.
+Paul Erdős recorded László Kalmár’s question in 1961 and expected an affirmative answer. N. P. Romanoff proved positive lower asymptotic density for every integer base greater than one in 1934. In version 6 of his preprint, Yuchen Ding proves positive lower asymptotic density for Lebesgue-almost every real base greater than one. For the golden ratio, he uses Ballot and Luca’s recurrence theorem to obtain positivity and a covering congruence argument to give an explicit upper bound on the upper density. Ding also proves that the set and its complement both have positive lower asymptotic density for real algebraic integer bases greater than one whose other conjugates all have absolute value at most one, including Pisot and Salem numbers. His proof of positivity for this class applies Ballot and Luca’s theorem to the sequence of traces.
 
-Previous manuscript commit: `91fb697fd78d6a8095f43a3aec19737aa5d890a8`
+Previous manuscript commit: `500845b521a55dfcac36acd0a635e1a336b56329`
 
 ## 中文题名
 
