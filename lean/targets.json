@@ -9,5 +9,33 @@
   "harness_revision": "84009d86218d9cbd7ae39fa138402d8f2b212e07",
   "repository": "lean4human/L4H-20261213-195254-C3A6-KalmarPrimeAndFlooredPowersPositiveLowerDensity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "05c4f6cbacd45641417f233be2d8796d00ed362e24fb09fc09830abb27608051",
+      "source": {
+        "revision": "91fb697fd78d6a8095f43a3aec19737aa5d890a8",
+        "path": "README.md",
+        "sha256": "e6901d16542dec95c86a8ef01dd2ce1096c7701e88298e88286b0dba6b898b0c",
+        "authors": [
+          "László Kalmár"
+        ],
+        "locator": "Some unsolved problems, volume 6, 1961, printed page 230, item 14, first paragraph. The sentence beginning with L. Kalmár asked me.",
+        "prior_credit": "Paul Erdős recorded László Kalmár’s question and predicted an affirmative answer. Romanoff proved the integer-base case in 1934. Yuchen Ding’s 2026 revision proves the almost-everywhere statement and treats specific algebraic bases, including the golden ratio and Pisot and Salem numbers, using Ballot and Luca’s recurrence theorem for the general algebraic case."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a real number $C>1$, let\n$$\nS_C=\\{p+\\lfloor C^k\\rfloor : p\\text{ is prime},\\ k\\in\\mathbb{Z}_{\\ge 0}\\}.\n$$\nDoes $S_C$ have positive lower asymptotic density for every such $C$? In other words, does\n$$\n\\liminf_{N\\to\\infty}\\frac{|S_C\\cap\\{1,\\ldots,N\\}|}{N}>0\n$$\nhold for every $C>1$?",
+          "title": "Kalmár’s Romanoff-type problem on primes and floored powers",
+          "value": "Formalizing this asks for a positive lower bound on the proportion of representable integers for each individual real base. It connects additive number theory with the distribution of the integer parts of real powers."
+        },
+        "zh": {
+          "statement": "对实数 $C>1$，令\n$$\nS_C=\\{p+\\lfloor C^k\\rfloor : p\\text{ 为素数},\\ k\\in\\mathbb{Z}_{\\ge 0}\\}.\n$$\n每个这样的 $C$ 所对应的集合 $S_C$ 都有正的下渐近密度吗？也就是说，对每个 $C>1$，是否都有\n$$\n\\liminf_{N\\to\\infty}\\frac{|S_C\\cap\\{1,\\ldots,N\\}|}{N}>0?\n$$",
+          "title": "卡尔马尔关于素数与取整幂之和的罗曼诺夫型问题",
+          "value": "这项形式化要求为每个实数底数证明可表示整数的比例有正的渐近下界。问题联系了加法数论与实数幂取整后的分布。"
+        }
+      }
+    }
+  }
 }
